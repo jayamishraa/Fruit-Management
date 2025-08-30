@@ -1,0 +1,43 @@
+# === Python (Backend) ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pot
+*.pyc
+*.mypy_cache/
+*.pytest_cache/
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+.eggs/
+.cache/
+.coverage
+coverage/
+*.mo
+
+# === Node.js / React (Frontend) ===
+frontend/node_modules/
+frontend/dist/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/out/
+
+
+# === Environment / Secrets ===
+*.env
+.env.*
+!.env.example
+
+# === IDE / OS Specific ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
